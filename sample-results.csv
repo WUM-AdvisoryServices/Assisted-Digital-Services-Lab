@@ -1,0 +1,4 @@
+indicator,numerator,denominator,percent,note
+Unassisted baseline mock attempts,12,24,50,Synthetic illustration
+Unassisted follow-up attempts,18,24,75,Synthetic illustration
+Assisted follow-up completions,4,24,16.7,Synthetic illustration
